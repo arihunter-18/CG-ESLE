@@ -1,0 +1,31 @@
+# Data files
+*.csv
+preprocessed_data.csv
+time_series_covid19_confirmed_global.csv
+
+
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+myenv
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
